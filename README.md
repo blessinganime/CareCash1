@@ -122,3 +122,11 @@ What we're building: CareCash1, a simple weekly paycheck splitter made specifica
 How it will help: Saves you from doing mental math every payday, protects your savings before you start spending on gas or groceries, and keeps an automatic list of every week you've saved so you can see your progress.
 What you'll need to do: Once a week when you get paid, open the page, type in your paycheck, bills, and savings rate (like 0.20 for 20%), and click Calculate & Save.
 What it won't do (yet): It does not connect directly to your bank account or automatically track individual store receipts—you stay in full control of entering your weekly check.
+
+
+
+
+https://github.com/user-attachments/assets/4b2b58de-06fc-4359-879e-6c728ee24957
+
+
+<img width="1858" height="967" alt="Screenshot 2026-12-08 215321" src="https://github.com/user-attachments/assets/1949b890-ff91-4693-96d3-a1436ecce2ee" />
