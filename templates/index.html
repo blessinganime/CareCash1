@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>CareCash: Your Weekly Budget Tracker</h1>
+    <p>Welcome to CareCash. A simple tool to help users budget wisely and save more.</p>
+    <div class="card">
+        <label for="weekly_pay">Weekly Pay ($):</label>
+        <input type="number" id="weekly_pay" placeholder="e.g. 1000">
+
+        <label for="bills">Weekly Bills ($):</label>
+        <input type="number" id="bills" placeholder="e.g. 350">
+
+        <label for="savings">Savings Rate (decimal):</label>
+        <input type="number" id="savings" placeholder="e.g. 0.20 for 20%">
+
+        <button id="calc-btn">Calculate & Save</button>
+    </div>
+
+    <div id="result-box">
+        <span id="savings-out"></span>
+        <span id="spending-out"></span>
+
+        <h3>Past Weeks</h3>
+        <ul id="history-list"></ul>
+    </div>
+
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

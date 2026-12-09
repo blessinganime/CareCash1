@@ -1,0 +1,41 @@
+body{
+    background-color:darkgoldenrod;
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card, #result-box{
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 6px;
+    box-sizing: border-box;
+}
+
+
+#calc-btn{
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: rgb(14, 13, 13);
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px; 
+    cursor: pointer;
+}
